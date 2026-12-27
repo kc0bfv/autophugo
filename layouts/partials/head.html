@@ -2,7 +2,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="keywords" content="{{ with .Site.Params.keywords }}{{ . }}{{ end }}">
 
-{{ $description := $.Param "description" }}
+{{ $description := or .Description .Site.Params.description }}
 {{- with $description }}<meta name="description" content="{{ . }}">{{ end }}
 {{ $author := .Params.author.name | default .Site.Params.author.name }}
 {{ $authorEmail := .Params.author.email | default .Site.Params.author.email }}

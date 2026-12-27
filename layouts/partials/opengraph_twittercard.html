@@ -1,4 +1,4 @@
-{{- $description := $.Param "description" }}
+{{- $description := or .Description .Site.Params.description }}
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{{ (.Scratch.Get "image").Permalink }}">

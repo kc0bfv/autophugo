@@ -17,7 +17,7 @@
     {{- range .Sections.ByDate }}
         {{- $title := .Title }}
         {{- $link := .RelPermalink }}
-        {{- $weight := default 0 (.Param "weight") }}
+        {{- $weight := default 0 (.Weight) }}
 
         {{- partial "scratch_set_retalbumthumb.html" . }}
         {{- /* Note that the Scratch below must come from . context, not $ */}}
